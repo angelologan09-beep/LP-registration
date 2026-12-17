@@ -253,30 +253,24 @@ if verify_btn:
                 with col_al:
                     st.markdown(
                         '<div class="qr-label">📱 AL – Non-Technical Learning Plan</div>'
-                        '<div class="qr-sub">For BBA, BCA, Polytechnic, and ITI students.</div>',
+                        '<div class="qr-sub">For BBA, BCA, Polytechnic, and ITI students.</div>'
+                        f'<div style="text-align:center;margin:.6rem 0 .5rem">'
+                        f'<a href="{AL_URL}" target="_blank" style="font-size:1rem;font-weight:700;color:#1a56db;word-break:break-all;">🔗 Open AL Learning Plan ↗</a></div>',
                         unsafe_allow_html=True,
                     )
                     st.image(make_qr(AL_URL), use_container_width=True)
-                    st.markdown(
-                        f'<div style="text-align:center;font-size:.8rem;color:#64748b;margin-top:.4rem">'
-                        f'<a href="{AL_URL}" target="_blank">Open link directly ↗</a></div>',
-                        unsafe_allow_html=True,
-                    )
 
                 # col_gap is intentionally empty — creates the visual gap
 
                 with col_aca:
                     st.markdown(
                         '<div class="qr-label">📱 ACA – Technical Learning Plan</div>'
-                        '<div class="qr-sub">For B.Tech students.</div>',
+                        '<div class="qr-sub">For B.Tech students.</div>'
+                        f'<div style="text-align:center;margin:.6rem 0 .5rem">'
+                        f'<a href="{ACA_URL}" target="_blank" style="font-size:1rem;font-weight:700;color:#1a56db;word-break:break-all;">🔗 Open ACA Learning Plan ↗</a></div>',
                         unsafe_allow_html=True,
                     )
                     st.image(make_qr(ACA_URL), use_container_width=True)
-                    st.markdown(
-                        f'<div style="text-align:center;font-size:.8rem;color:#64748b;margin-top:.4rem">'
-                        f'<a href="{ACA_URL}" target="_blank">Open link directly ↗</a></div>',
-                        unsafe_allow_html=True,
-                    )
 
         # ── CASE 3: Not registered ────────────────────────────────────────────
         else:
@@ -302,28 +296,22 @@ if verify_btn:
             with col_al:
                 st.markdown(
                     '<div class="qr-label">📱 AL – Non-Technical Learning Plan</div>'
-                    '<div class="qr-sub">For BBA, BCA, Polytechnic, and ITI students.</div>',
+                    '<div class="qr-sub">For BBA, BCA, Polytechnic, and ITI students.</div>'
+                    f'<div style="text-align:center;margin:.6rem 0 .5rem">'
+                    f'<a href="{AL_URL}" target="_blank" style="font-size:1rem;font-weight:700;color:#1a56db;word-break:break-all;">🔗 Open AL Learning Plan ↗</a></div>',
                     unsafe_allow_html=True,
                 )
                 st.image(make_qr(AL_URL), use_container_width=True)
-                st.markdown(
-                    f'<div style="text-align:center;font-size:.8rem;color:#64748b;margin-top:.4rem">'
-                    f'<a href="{AL_URL}" target="_blank">Open link directly ↗</a></div>',
-                    unsafe_allow_html=True,
-                )
 
             with col_aca:
                 st.markdown(
                     '<div class="qr-label">📱 ACA – Technical Learning Plan</div>'
-                    '<div class="qr-sub">For B.Tech students.</div>',
+                    '<div class="qr-sub">For B.Tech students.</div>'
+                    f'<div style="text-align:center;margin:.6rem 0 .5rem">'
+                    f'<a href="{ACA_URL}" target="_blank" style="font-size:1rem;font-weight:700;color:#1a56db;word-break:break-all;">🔗 Open ACA Learning Plan ↗</a></div>',
                     unsafe_allow_html=True,
                 )
                 st.image(make_qr(ACA_URL), use_container_width=True)
-                st.markdown(
-                    f'<div style="text-align:center;font-size:.8rem;color:#64748b;margin-top:.4rem">'
-                    f'<a href="{ACA_URL}" target="_blank">Open link directly ↗</a></div>',
-                    unsafe_allow_html=True,
-                )
 
 # ── Footer ─────────────────────────────────────────────────────────────────────
 st.markdown(
